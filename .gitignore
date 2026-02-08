@@ -1,0 +1,23 @@
+# ===== Python =====
+venv/
+.venv/
+backend/venv/
+backend/.venv/
+__pycache__/
+*.pyc
+
+# ===== Node / Next.js =====
+node_modules/
+frontend/node_modules/
+.next/
+frontend/.next/
+
+# ===== Env =====
+.env*
+
+# ===== Databases / Runtime =====
+backend/chroma_db/
+
+# ===== OS =====
+.DS_Store
+Thumbs.db

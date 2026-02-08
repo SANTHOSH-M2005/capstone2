@@ -1,0 +1,9 @@
+flask
+flask-cors
+numpy
+pillow
+torch
+transformers
+chromadb
+sentence-transformers
+opencv-python
